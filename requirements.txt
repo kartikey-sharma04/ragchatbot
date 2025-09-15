@@ -1,0 +1,39 @@
+# Core Streamlit Framework
+streamlit
+
+# LangChain Components
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-core
+
+# HuggingFace and Embeddings
+transformers
+sentence-transformers
+huggingface_hub
+
+# Vector Database and Search
+faiss-cpu
+rank_bm25
+
+# Document Processing Libraries
+pypdf
+unstructured[pdf]
+python-docx
+openpyxl
+xlrd
+
+# Environment and Configuration
+python-dotenv
+
+# Data Processing
+pandas
+pathlib
+
+# Type Annotations and Validation
+pydantic
+typing-extensions
+
+# Additional Utilities
+regex
