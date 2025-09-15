@@ -23,6 +23,7 @@ unstructured[pdf]
 python-docx
 openpyxl
 xlrd
+msoffcrypto-tool
 
 # Environment and Configuration
 python-dotenv
@@ -37,3 +38,4 @@ typing-extensions
 
 # Additional Utilities
 regex
+
